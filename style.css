@@ -1,0 +1,297 @@
+:root {
+    --primary-color: #FFD700; /* Amarelo */
+    --secondary-color: #000000;
+    --text-color: #333;
+    --white-color: #FFFFFF;
+    --grey-color: #f4f4f4;
+}
+
+/* Base global */
+html {
+    font-size: 16px; /* Define o tamanho base para 1rem */
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    line-height: 1.6;
+    color: var(--text-color);
+}
+
+.container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 1.25rem; /* 20px */
+}
+
+/* Header - Hero Section */
+.hero-section {
+    background-color: var(--secondary-color);
+    color: var(--white-color);
+    text-align: center;
+    padding: 6.25rem 1.25rem; /* 100px 20px */
+}
+
+.hero-content h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1.25rem; /* 20px */
+    line-height: 1.2;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    margin-bottom: 2.5rem; /* 40px */
+}
+
+/* Button CTA and Hover Animation */
+.button-cta {
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    padding: 0.9375rem 1.875rem; /* 15px 30px */
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 50px;
+    font-size: 1rem;
+    transition: transform 0.3s ease, background-color 0.3s ease, color 0.3s ease;
+}
+
+.button-cta:hover {
+    background-color: #00C853; /* Verde no hover */
+    color: var(--white-color); /* Texto branco para melhor contraste */
+    transform: scale(1.05);
+}
+
+.button-cta:active {
+    background-color: #00A042; /* Verde mais escuro ao clicar */
+    transform: scale(1.02);
+}
+
+.hero-button {
+    font-size: 1.2rem;
+    padding: 1.25rem 2.5rem; /* 20px 40px */
+}
+
+/* Social Proof Section */
+.social-proof {
+    text-align: center;
+    padding: 3.75rem 1.25rem; /* 60px 20px */
+}
+
+.social-proof h2 {
+    font-size: 2rem;
+    margin-bottom: 0.625rem; /* 10px */
+}
+
+.stats-container {
+    display: flex;
+    justify-content: center;
+    gap: 3.125rem; /* 50px */
+    margin-top: 2.5rem; /* 40px */
+}
+
+.stat-item h3 {
+    font-size: 2.5rem;
+    color: var(--primary-color);
+    margin: 0;
+}
+
+.stat-item p {
+    font-weight: 600;
+    margin-top: 0.3125rem; /* 5px */
+}
+
+/* General Sections */
+section {
+    padding: 5rem 1.25rem; /* 80px 20px */
+    text-align: center;
+}
+
+.social-proof, .offer-section {
+    background-color: var(--white-color);
+}
+
+.offer-section .button-cta {
+    margin-top: 1.5625rem; /* 25px */
+}
+
+.pricing-section, .faq-section {
+    background-color: var(--grey-color);
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    max-width: 600px;
+    margin: 1.25rem auto; /* 20px */
+}
+
+ul li {
+    background-color: var(--white-color);
+    padding: 0.9375rem; /* 15px */
+    margin-bottom: 0.625rem; /* 10px */
+    border-radius: 10px;
+    font-weight: 600;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Pricing Section - Cards */
+.pricing-subtitle {
+    font-size: 1.1rem;
+    font-weight: 500;
+    margin-bottom: 3.125rem; /* 50px */
+}
+
+.pricing-cards {
+    display: flex;
+    justify-content: center;
+    gap: 1.25rem; /* 20px */
+    flex-wrap: wrap;
+    max-width: 100%;
+}
+
+.pricing-card {
+    background-color: var(--white-color);
+    padding: 2.5rem 1.875rem; /* 40px 30px */
+    border-radius: 15px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+    width: 300px; /* Largura padrão para desktop */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    box-sizing: border-box; /* Adicionado para incluir padding na largura */
+}
+
+.pricing-card:hover {
+    transform: translateY(-0.625rem); /* -10px */
+}
+
+.pricing-card h3 {
+    font-size: 1.8rem;
+    margin-top: 0;
+}
+
+.pricing-card .price {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 1.25rem; /* 20px */
+    color: var(--primary-color);
+}
+
+.pricing-card ul {
+    margin: 0 0 1.875rem; /* 30px */
+    text-align: left;
+    min-height: 9.375rem; /* 150px */
+}
+
+.pricing-card ul li {
+    box-shadow: none;
+    padding: 0.625rem 0; /* 10px 0 */
+    border-bottom: 1px solid #eee;
+    font-weight: normal;
+}
+
+.pricing-card .button-cta {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.pricing-card.featured {
+    transform: scale(1.05) translateY(-0.625rem); /* -10px */
+    background-color: var(--secondary-color);
+    color: var(--white-color);
+    border: 3px solid var(--primary-color);
+}
+
+.pricing-card.featured:hover {
+    transform: scale(1.08) translateY(-0.625rem); /* -10px */
+}
+
+.pricing-card.featured .price {
+    color: var(--primary-color);
+}
+
+.pricing-card.featured h3 {
+    color: var(--white-color);
+}
+
+.pricing-card.featured .button-cta {
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+}
+
+.pricing-card.featured .button-cta:hover {
+    background-color: #00C853; /* Verde no hover */
+    color: var(--white-color); /* Texto branco para melhor contraste */
+}
+
+.pricing-card.featured .button-cta:active {
+    background-color: #00A042; /* Verde mais escuro ao clicar */
+}
+
+.pricing-card.featured ul li {
+    background-color: var(--secondary-color);
+    color: var(--white-color);
+    border-bottom: 1px solid #444;
+}
+
+.badge {
+    position: absolute;
+    top: -0.9375rem; /* -15px */
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    padding: 0.3125rem 0.9375rem; /* 5px 15px */
+    border-radius: 50px;
+    font-weight: bold;
+    font-size: 0.9rem;
+    white-space: nowrap;
+}
+
+/* FAQ Section */
+.faq-item {
+    background-color: var(--white-color);
+    margin-bottom: 1.25rem; /* 20px */
+    padding: 1.25rem; /* 20px */
+    border-radius: 10px;
+    cursor: pointer;
+    text-align: left;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.faq-item .faq-answer {
+    display: none;
+    margin-top: 0.625rem; /* 10px */
+}
+
+/* Footer */
+.footer {
+    background-color: #222;
+    color: #999;
+    text-align: center;
+    padding: 1.25rem; /* 20px */
+}
+
+/* Media Queries for Responsiveness */
+@media (max-width: 768px) {
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+    .hero-content p {
+        font-size: 1rem;
+    }
+    .stats-container {
+        flex-direction: column;
+        gap: 1.25rem; /* 20px */
+    }
+    .pricing-cards {
+        flex-direction: column;
+        align-items: center;
+        gap: 1.5625rem; /* 25px */
+        padding: 0 1.25rem; /* Adiciona o padding lateral aqui */
+    }
+    .pricing-card {
+        width: 100%;
+        max-width: none;
+        margin: 0; /* Remove as margens laterais que causaram o problema */
+    }
+}
